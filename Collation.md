@@ -4,6 +4,7 @@
 
 * [CLDR Collation Charts](https://unicode-org.github.io/cldr-staging/charts/latest/collation/index.html)
 * [CLDR Collation Guidelines](http://cldr.unicode.org/index/cldr-spec/collation-guidelines)
+* [FieldWorks Sorting With ICU Rules](https://software.sil.org/fieldworks/wp-content/uploads/sites/38/2019/09/FieldWorks-Sorting-With-ICU-Rules.pdf}
 * [ICU4C API Reference](https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/)
 * [ICU User Guide: Collation](https://unicode-org.github.io/icu/userguide/collation/)
 * [Issues in Indic Language Collation](https://www.unicode.org/notes/tn1/) (UTN 1)

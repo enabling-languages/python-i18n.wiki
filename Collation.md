@@ -1,0 +1,18 @@
+# Collation
+
+## Resources
+
+* [CLDR Collation Charts](https://unicode-org.github.io/cldr-staging/charts/latest/collation/index.html)
+* [CLDR Collation Guidelines](http://cldr.unicode.org/index/cldr-spec/collation-guidelines)
+* [ICU4C API Reference](https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/)
+* [ICU User Guide: Collation](https://unicode-org.github.io/icu/userguide/collation/)
+* [Issues in Indic Language Collation](https://www.unicode.org/notes/tn1/) (UTN 1)
+* [Representing Myanmar in Unicode:Details and Examples](https://www.unicode.org/notes/tn11/) (UTN 11)
+* [Tailoring Collation to Users and Languages](https://www.unicodeconference.org/presentations/TS1T2-Scherer.pdf)
+* [Unicode Collation Algorithm](https://www.unicode.org/reports/tr10/) (UTS 10)
+* [Unicode Collation Case Study: Sorting French Topic Lists](https://www.unicode.org/notes/tn34/) (UTN 34)
+
+## Python modules
+
+* [PyICU](https://pypi.org/project/PyICU/)
+* [PyUCA](https://pypi.org/project/pyuca/)

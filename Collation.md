@@ -22,5 +22,5 @@ Other resources:
 
 ## Python modules
 
-* [PyICU](https://pypi.org/project/PyICU/) (Unicode version supported depends on version of icu4c installed on system)
+* [PyICU](https://pypi.org/project/PyICU/) (Unicode version supported depends on [[version|Versions]] of icu4c installed on system)
 * [PyUCA](https://pypi.org/project/pyuca/) (Unicode 10.0)

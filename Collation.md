@@ -20,6 +20,7 @@ Other resources:
 * [Representing Myanmar in Unicode:Details and Examples](https://www.unicode.org/notes/tn11/) (UTN 11)
 * [Tailoring Collation to Users and Languages](https://www.unicodeconference.org/presentations/TS1T2-Scherer.pdf)
 * [Unicode Collation Case Study: Sorting French Topic Lists](https://www.unicode.org/notes/tn34/) (UTN 34)
+* [SIL Locale Data repository](https://github.com/silnrsi/sldr) (SLDR)
 
 ## Python modules
 

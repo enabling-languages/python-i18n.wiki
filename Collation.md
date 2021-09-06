@@ -9,8 +9,9 @@
 * [CLDR Tailored Collation Charts](https://unicode-org.github.io/cldr-staging/charts/latest/collation/index.html)
 * [ICU4C API Reference](https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/)
 * [ICU User Guide: Collation](https://unicode-org.github.io/icu/userguide/collation/)
-* [UCA files](https://github.com/unicode-org/cldr/tree/latest/common/uca) (CLDR and DUCET)
+* UCA files ([CLDR](https://github.com/unicode-org/cldr/tree/latest/common/uca) and [DUCET](https://www.unicode.org/Public/UCA/latest/))
 * [Language specific collation files](https://github.com/unicode-org/cldr/tree/latest/common/collation)
+* [ICU Collation Demo](https://icu4c-demos.unicode.org/icu-bin/collation.html)
 
 Other resources:
 

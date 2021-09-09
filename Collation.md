@@ -1,5 +1,3 @@
-# Collation
-
 ## Resources
 
 * [Unicode Collation Algorithm](https://www.unicode.org/reports/tr10/) (UTS 10)

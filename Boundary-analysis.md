@@ -6,5 +6,5 @@
 
 ## Python packages
 
-* [Grapheme](https://pypi.org/project/grapheme/)
-* [PyICU](https://pypi.org/project/PyICU/)
+* [Grapheme](https://pypi.org/project/grapheme/) &ndash; grapheme boundaries and string operations on a grapheme rather than codepoint level.
+* [PyICU](https://pypi.org/project/PyICU/) &ndash; grapheme, word, line, and sentence boundaries

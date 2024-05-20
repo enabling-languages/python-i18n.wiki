@@ -1,5 +1,8 @@
 |ICU4C Release |CLDR |Unicode |
 |------- |---- |-------- |
+|ICU 75 |45 |15.1 |
+|ICU 74 |44 |15.1 |
+|ICU 73 |43 |15 |
 |ICU 72 |42 |15 |
 |ICU 71 |41 |14 |
 |ICU 70 |40 |14 |
@@ -24,3 +27,5 @@
 |ICU 51 |23 |6.2 |
 |ICU 50 |22.1 |6.2 |
 |ICU 49 |21.0.1 |6.1 |
+
+See [icu.unicode.org/download/](https://icu.unicode.org/download/)
